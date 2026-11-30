@@ -1,0 +1,261 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<title>~*faded_signal*~ :: weblog</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpolygon points='8,1 14,4.5 14,11.5 8,15 2,11.5 2,4.5' fill='%23d9935a'/%3E%3C/svg%3E">
+<style type="text/css">
+body {
+  margin: 0; padding: 18px 0 40px;
+  background-color: #8f9a86;
+  background-image:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .3 0 0 0 0 .28 0 0 0 0 .2 0 0 0 .28 0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E"),
+    repeating-linear-gradient(0deg, rgba(255,255,255,.035) 0 1px, transparent 1px 3px);
+  font-family: Verdana, Tahoma, Geneva, sans-serif; font-size: 11px; color: #3b3a33;
+}
+a { color: #a8552a; text-decoration: none; border-bottom: 1px dotted #a8552a; }
+a:hover { color: #fff; background: #a8552a; }
+#wrap { width: 770px; margin: 0 auto; }
+#banner {
+  height: 120px; border: 1px solid #4d5246; position: relative; overflow: hidden;
+  background: linear-gradient(180deg, #e9c48d 0%, #e3a26c 38%, #b98a72 58%, #6f8a86 59%, #55716f 100%);
+}
+#banner:after { content: ""; position: absolute; inset: 0;
+  background: repeating-linear-gradient(0deg, rgba(0,0,0,.09) 0 1px, transparent 1px 2px); mix-blend-mode: multiply; }
+#banner .sun { position: absolute; left: 520px; top: 26px; width: 74px; height: 74px; border-radius: 50%;
+  background: radial-gradient(circle, #fbe7b9 0 55%, rgba(251,231,185,0) 72%); filter: blur(1px); opacity: .85; }
+#banner h1 { position: absolute; left: 22px; top: 22px; margin: 0; font: italic normal 38px Georgia, "Times New Roman", serif;
+  color: #fdf3dd; letter-spacing: 2px; text-shadow: 2px 2px 0 rgba(80,60,40,.35); filter: blur(.35px); }
+#banner .sub { position: absolute; left: 26px; top: 72px; color: #fff6e2; font-size: 10px; letter-spacing: 3px; opacity: .85; }
+#banner .hex { position: absolute; right: 26px; bottom: 14px; color: rgba(255,250,235,.55); font: 10px "Courier New", monospace; }
+#nav { background: #4d5246; color: #d8d3bc; padding: 3px 8px; font-size: 10px; border: 1px solid #4d5246; border-top: 0; }
+#nav a { color: #efe5c8; border: 0; margin-right: 10px; }
+#cols { display: table; width: 100%; margin-top: 10px; border-spacing: 0; }
+#side, #main { display: table-cell; vertical-align: top; }
+#side { width: 190px; padding-right: 10px; }
+.box { background: #f1ead6; border: 1px solid #6b6f5e; margin-bottom: 10px; }
+.box .hd { background: #7c8a78; color: #f8f1dc; font-weight: bold; padding: 2px 6px; font-size: 10px; letter-spacing: 1px; }
+.box .bd { padding: 7px; line-height: 1.5; }
+.photo { width: 160px; height: 140px; margin: 2px auto 6px; border: 4px solid #fff; outline: 1px solid #8a8670;
+  background: linear-gradient(170deg, #d8b27f 0%, #c9876a 45%, #8aa39a 46%, #6e8b80 100%); position: relative; filter: saturate(.75) contrast(.92);
+  box-shadow: 2px 2px 0 rgba(0,0,0,.15); }
+.photo:before { content: ""; position: absolute; left: 50px; top: 22px; width: 58px; height: 58px;
+  clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%); background: rgba(255,240,210,.55); }
+.photo:after { content: ""; position: absolute; inset: 0; background:
+  url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='90' height='90'%3E%3Cfilter id='g'%3E%3CfeTurbulence baseFrequency='.75'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 .9 0 0 0 .35 0'/%3E%3C/filter%3E%3Crect width='90' height='90' filter='url(%23g)'/%3E%3C/svg%3E"); mix-blend-mode: overlay; }
+.cap { text-align: center; font-style: italic; color: #6d6a58; font-size: 10px; }
+table.cal { width: 100%; border-collapse: collapse; font-size: 9px; text-align: center; }
+table.cal td { padding: 1px; color: #7a7765; }
+table.cal td.on a { font-weight: bold; }
+table.cal th { color: #a8552a; font-weight: normal; }
+.btn88 { display: inline-block; width: 86px; height: 29px; border: 1px solid #333; margin: 2px 1px; font: bold 8px/29px Tahoma, sans-serif;
+  text-align: center; letter-spacing: 1px; overflow: hidden; }
+.counter { font: bold 13px "Courier New", monospace; background: #1d1f19; color: #9fd0a8; padding: 1px 5px; letter-spacing: 3px; border: 2px inset #777; }
+.entry { background: #f6f0de; border: 1px solid #6b6f5e; margin-bottom: 12px; }
+.entry .date { background: #c9b48d; color: #4a3f2c; font: bold 11px Georgia, serif; padding: 3px 8px; letter-spacing: 1px; border-bottom: 1px solid #8f7c5b; }
+.entry .body { padding: 10px 14px 6px; line-height: 1.65; }
+.entry h2 { font: italic 17px Georgia, serif; color: #55716f; margin: 0 0 6px; }
+.entry .meta { font-size: 10px; color: #7d7864; margin: 8px 0 0; }
+.entry .foot { border-top: 1px dashed #b7ab8c; padding: 3px 14px; font-size: 10px; color: #7d7864; text-align: right; }
+.mood { font-size: 10px; color: #6d6a58; background: #ece3c9; padding: 3px 7px; margin: 8px 0 2px; border-left: 3px solid #d9935a; }
+blockquote { margin: 6px 0 6px 10px; padding-left: 8px; border-left: 2px solid #b9c2ac; color: #5a5b4c; font-style: italic; }
+pre { font: 11px "Courier New", monospace; background: #e8e0c6; padding: 5px 7px; border: 1px solid #c8bc9a; white-space: pre-wrap; margin: 6px 0; }
+#flasher { margin: 10px 0 4px; padding: 9px 10px; background: #e9e2c8; border: 1px solid #a99c79; }
+#flasher button { font: bold 11px Verdana, sans-serif; color: #3b3a33; background: linear-gradient(#f8f1dc, #d8ccab);
+  border: 1px solid #77705a; padding: 4px 11px; margin: 2px 6px 2px 0; cursor: pointer; }
+#flasher button:hover:not([disabled]) { background: linear-gradient(#fff6de, #e8b48a); }
+#flasher button[disabled] { color: #9a9480; cursor: default; }
+#bar { height: 11px; border: 1px solid #6b6f5e; background: #fbf7ea; margin: 8px 0 4px; }
+#bar div { height: 100%; width: 0; background: repeating-linear-gradient(90deg, #d9935a 0 6px, #c27b48 6px 8px); transition: width .25s; }
+#log { font: 10px "Courier New", monospace; color: #4d5246; min-height: 14px; }
+#log.err { color: #a3321e; }
+.tape { display: inline-block; background: rgba(255,248,214,.8); padding: 0 4px; transform: rotate(-1.5deg); border: 1px solid #ddd0a5; }
+marquee { color: #6e8b80; font-size: 10px; }
+#footer { text-align: center; font-size: 9px; color: #e6e0c8; margin-top: 14px; line-height: 1.7; }
+#footer a { color: #fff6e2; border-color: #fff6e2; }
+</style>
+</head>
+<body>
+<div id="wrap">
+
+<div id="banner">
+  <div class="sun"></div>
+  <h1>faded signal</h1>
+  <div class="sub">a weblog for the little blue fm-1 &nbsp;::&nbsp; est. some summer</div>
+  <div class="hex">0xF5 &middot; FM-1_962 &middot; 44.1khz</div>
+</div>
+<div id="nav"><a href="#flash">install</a> <a href="#controls">controls</a> <a href="#back">going back</a> <a href="https://github.com/AveyCole/faded-signal-fm1">source</a> <a href="https://github.com/AveyCole/faded-signal">3ds version</a></div>
+
+<div id="cols">
+<div id="side">
+  <div class="box"><div class="hd">:: about me ::</div><div class="bd">
+    <div class="photo"></div>
+    <div class="cap">me, the summer the tape deck died</div>
+    <br><b>name:</b> faded signal<br><b>age:</b> v1.0<br><b>location:</b> your fm-1<br><b>likes:</b> warped tape, low sun, hexagons, 6 drum kits<br><b>dislikes:</b> clean signals<br>
+  </div></div>
+
+  <div class="box"><div class="hd">:: archives ::</div><div class="bd">
+    <table class="cal">
+      <tr><th colspan="7">november</th></tr>
+      <tr><td>s</td><td>m</td><td>t</td><td>w</td><td>t</td><td>f</td><td>s</td></tr>
+      <tr><td></td><td></td><td></td><td></td><td></td><td></td><td>1</td></tr>
+      <tr><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td><td>8</td></tr>
+      <tr><td>9</td><td>10</td><td>11</td><td>12</td><td>13</td><td>14</td><td>15</td></tr>
+      <tr><td>16</td><td>17</td><td>18</td><td>19</td><td>20</td><td>21</td><td>22</td></tr>
+      <tr><td>23</td><td>24</td><td>25</td><td>26</td><td>27</td><td>28</td><td class="on"><a href="#flash">29</a></td></tr>
+      <tr><td>30</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+    </table>
+  </div></div>
+
+  <div class="box"><div class="hd">:: tip jar ::</div><div class="bd" style="text-align:center">
+    <img src="cheddar-butt.jpg" alt="Gray and white cat yawning among dry oak leaves" style="width:160px;border:4px solid #fff;outline:1px solid #8a8670;transform:rotate(1.5deg);filter:saturate(.8) sepia(.12)"><br>
+    <i style="color:#6d6a58">cheddar butt</i><br><br>
+    if faded signal made something nice happen, feed the cat:<br>
+    &raquo; <a href="https://ko-fi.com/aveycole">ko-fi</a> &nbsp; &raquo; <a href="https://buymeacoffee.com/aveycole">buy me a coffee</a>
+  </div></div>
+
+  <div class="box"><div class="hd">:: sites ::</div><div class="bd">
+    &raquo; <a href="https://github.com/AveyCole/faded-signal-fm1">the source</a><br>
+    &raquo; <a href="https://github.com/AveyCole/faded-signal">for the new 3ds</a><br>
+    &raquo; <a href="https://github.com/zvenson/dinghy">dinghy</a> (what it's built on)<br>
+    &raquo; <a href="https://thefirmwarehub.com">fm-1 firmware hub</a><br>
+  </div></div>
+
+  <div class="box"><div class="hd">:: buttons ::</div><div class="bd" style="text-align:center">
+    <span class="btn88" style="background:linear-gradient(#e7b27f,#6e8b80);color:#fff8e6">FADED SIGNAL</span>
+    <span class="btn88" style="background:#2a2d26;color:#9fd0a8">NO FPU ZONE</span>
+    <span class="btn88" style="background:#f1ead6;color:#a8552a">TAPE &gt; DIGITAL</span>
+    <span class="btn88" style="background:#55716f;color:#efe5c8">44100 HZ</span>
+  </div></div>
+
+  <div class="box"><div class="hd">:: visitors ::</div><div class="bd" style="text-align:center">
+    <span class="counter" id="ctr">000000</span><br><span style="font-size:9px;color:#7d7864">since the day it worked</span>
+  </div></div>
+</div>
+
+<div id="main">
+  <marquee scrollamount="2">&middot; the past inside the present &middot; you can still hear it if you hold the chord &middot; best viewed in chrome or edge at 1024x768 &middot;</marquee>
+
+  <div class="entry" id="flash">
+    <div class="date">Saturday, November 29</div>
+    <div class="body">
+      <h2>it's finally on the fm-1</h2>
+      I made a little synth inspired by my love for Boards of Canada which I chose to showcase in an FM-1 group while
+      piggybacking off of my post about porting FM-1 firmware to the 3DS. Naturally this led to the question of "Is this
+      available for the FM-1?"
+      <br><br>
+      Now it is! Enjoy!
+      <br><br>
+      -A.V.
+
+      <div id="flasher">
+        <button id="b1">1. connect</button><button id="b2" disabled>2. install faded signal</button>
+        <span style="font-size:10px;color:#7d7864">or <label style="border-bottom:1px dotted #a8552a;color:#a8552a;cursor:pointer">pick a .fwsc file<input type="file" id="pick" accept=".fwsc" style="display:none"></label></span>
+        <div id="bar"><div></div></div>
+        <div id="log">waiting&hellip;</div>
+      </div>
+      <span class="tape">don't unplug it while the bar is moving.</span> (it will ask you to replug it once, before the bar starts, that one's fine.) if it gets cut off anyway, just plug it back in, press connect, then install again, it picks up where it left off.
+
+      <div class="mood"><b>current mood:</b> nostalgic &nbsp;&middot;&nbsp; <b>listening to:</b> the hum of an old cassette deck</div>
+    </div>
+    <div class="foot">posted 4:12 pm &nbsp;|&nbsp; <a href="#flash">eprops (11)</a> &nbsp;|&nbsp; <a href="https://github.com/AveyCole/faded-signal-fm1/issues">comments (4)</a></div>
+  </div>
+
+  <div class="entry" id="controls">
+    <div class="date">Friday, November 28</div>
+    <div class="body">
+      <h2>how to drive it (notes to self)</h2>
+      <b>PLAY</b> starts the groove, <b>REC</b> records steps live.<br>
+      <b>SEQ</b> = groove page. knobs edit the selected track, SEL flips to vol / pan / pages / tempo, OCT &minus;/+ flips through the 4 pages, PRESETS changes the drum kit (the name shows up top).<br>
+      <b>EDIT</b> = the mixer. kick snare metal perc, then SEL for hex, chord, live keys and swing. finally the synth stops drowning the drums.<br>
+      <b>FX</b> = the fun one. hold a white key for stutter, tapestop, reverse, radio, warp, dub, wash&hellip; SEL makes them latch. press FX again for tape age / wow.<br>
+      <b>ARP</b> = arpeggiator. <b>SAVE</b> = keep your sound in one of 8 slots.
+      <br><b>p-locks</b> = hold a step and turn a knob. that step gets its own pitch / decay / color / shape (SEL for vol / pan). locked steps get a little dot. ARP while holding unlocks it.<br>
+      <b>GLO</b> on the groove page = the <b>sequence genie</b>. rub the lamp. SELECT picks a row, any knob sets it, SAVE makes a pattern, OCT&minus; takes it back.
+      <blockquote>hex and chord remember the sound you recorded them with, so you can change the main sound and they stay put.</blockquote>
+      <div class="mood"><b>current mood:</b> calm &nbsp;&middot;&nbsp; <b>listening to:</b> rain on a car roof, mostly</div>
+    </div>
+    <div class="foot">posted 11:47 pm &nbsp;|&nbsp; <a href="#controls">eprops (7)</a></div>
+  </div>
+
+  <div class="entry" id="back">
+    <div class="date">Thursday, November 27</div>
+    <div class="body">
+      <h2>can i go back?</h2>
+      yes. faded signal keeps the normal update path, so the <a href="https://thefirmwarehub.com">fm-1 firmware hub</a>
+      can put the official firmware (or anything else) back whenever you want. if something ever goes badly wrong, hold
+      <b>OCT&minus;</b> while you switch it on and it boots into a rescue mode that only does updates.
+      <br><br>
+      one thing: your saved patterns and sounds live on the device and probably won't survive switching to a different
+      firmware. installing firmware is at your own risk, the usual.
+      <pre>python tools/fm1_install.py faded-signal.fwsc --yes</pre>
+      ^ for the command line people.
+    </div>
+    <div class="foot">posted 2:03 am &nbsp;|&nbsp; <a href="#back">eprops (3)</a></div>
+  </div>
+</div>
+</div>
+
+<div id="footer">
+  gpl-3.0 &middot; built on dinghy &middot; not affiliated with m-vave<br>
+  <a href="#">top</a> &middot; <a href="https://github.com/AveyCole/faded-signal-fm1">sign my guestbook</a>
+</div>
+</div>
+
+<script src="fm1ota.js?v=9"></script>
+<script>
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  var n = 13000 + Math.floor((Date.now() / 86400000 - 20400) * 37) % 9000;
+  $("ctr").textContent = String(n).padStart(6, "0");
+  var dev = null, pkg = null, busy = false;
+  function say(t, err) { $("log").textContent = t; $("log").className = err ? "err" : ""; }
+  function bar(p) { $("bar").firstChild.style.width = p + "%"; }
+  function ready() { $("b2").disabled = !(dev && pkg) || busy; }
+
+  if (!navigator.requestMIDIAccess) { say("this browser can't talk midi :( try chrome or edge on a computer", true); $("b1").disabled = true; }
+
+  fetch("faded-signal.fwsc").then(function (r) { if (!r.ok) throw 0; return r.arrayBuffer(); })
+    .then(function (b) { pkg = FM1.loadPackage(new Uint8Array(b)); ready(); })
+    .catch(function () { say("couldn't load the firmware file, pick one by hand", true); });
+
+  $("pick").onchange = function (e) {
+    var f = e.target.files[0]; if (!f) return;
+    f.arrayBuffer().then(function (b) {
+      try { pkg = FM1.loadPackage(new Uint8Array(b)); $("b2").textContent = "2. install " + pkg.product; say("loaded " + f.name + " (" + pkg.product + ")"); }
+      catch (x) { pkg = null; say(x.message, true); }
+      ready();
+    });
+  };
+
+  $("b1").onclick = async function () {
+    if (busy) return; busy = true; $("b1").disabled = true;
+    try {
+      say("asking the browser for midi…");
+      await FM1.init();
+      say("looking for the fm-1…");
+      if (dev) { dev.link.close(); dev = null; }
+      dev = await FM1.find();
+      if (!dev) throw new Error("didn't find it. data cable? other app using it? then press connect again");
+      say("found " + dev.id.text + (dev.id.loader ? " (in update mode, install will finish it)" : ""));
+    } catch (x) { say(x.message || String(x), true); }
+    busy = false; $("b1").disabled = false; ready();
+  };
+
+  $("b2").onclick = async function () {
+    if (!dev || !pkg || busy) return;
+    if (!confirm("install " + pkg.product + " on " + dev.id.text + "?\nkeep it plugged in until it's done.")) return;
+    busy = true; ready(); $("b1").disabled = true; bar(0);
+    FM1.onWait = function (ports) { say($("log").textContent.split(" [")[0] + " [chrome sees: " + ports + "]"); };
+    try {
+      var id = await FM1.install(dev, pkg, function (msg, p) {
+        if (p !== undefined) { bar(p); say(msg + " " + p + "%"); } else say(msg);
+      });
+      bar(100); say("done! the fm-1 runs " + id + ". go make something warped.");
+    } catch (x) { say(x.message || String(x), true); }
+    dev = null; busy = false; $("b1").disabled = false; ready();
+  };
+})();
+</script>
+</body>
+</html>
